@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Sorting Visualizer</h1>
+
+  <div class="controls">
+
+  <input type="number" id="size" placeholder="Size (5-100)">
+
+  <input type="text" id="elements" placeholder="Values (e.g. 5,3,8 or 5 3 8)">
+
+  <select id="algorithm">
+    <option value="bubble">Bubble</option>
+    <option value="insertion">Insertion</option>
+    <option value="selection">Selection</option>
+    <option value="merge">Merge</option>
+    <option value="quick">Quick</option>
+  </select>
+
+ <label>Speed:</label>
+ <input type="range" id="speed" min="50" max="1500" value="500">
+
+  <button onclick="generateArray()">Random</button>
+  <button onclick="generateFromInput()">Custom</button>
+  <button onclick="startSort()">Start</button>
+
+</div>
+
+  <div id="array"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
