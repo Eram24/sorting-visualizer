@@ -78,7 +78,7 @@ function generateFromInput() {
 
 // Delay
 function sleep(ms) {
-  return new Promise(resolve => setTimeout(resolve, ms));
+  return new Promise(resolve => setTimeout(resolve, 2000-ms));
 }
 
 // Swap
